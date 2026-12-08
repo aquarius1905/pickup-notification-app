@@ -10,10 +10,10 @@
     "newArchEnabled": true,
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.aquarius1905.pickupnotification"
+      "bundleIdentifier": "com.koshinyk.pickupnotification"
     },
     "android": {
-      "package": "com.aquarius1905.pickupnotification",
+      "package": "com.koshinyk.pickupnotification",
       "allowBackup": false,
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
